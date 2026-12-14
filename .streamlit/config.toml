@@ -1,0 +1,19 @@
+[theme]
+base = "light"
+primaryColor = "#3979E8"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F7FC"
+textColor = "#1B2F5B"
+borderColor = "#E3E9F2"
+font = "sans-serif"
+headingFont = "sans-serif"
+headingFontWeights = [700, 700, 600, 600, 500, 500]
+baseFontSize = 16
+baseRadius = "12px"
+buttonRadius = "10px"
+showWidgetBorder = true
+paddingTop = "1.5rem"
+paddingBottom = "2rem"
+
+[client]
+toolbarMode = "minimal"
