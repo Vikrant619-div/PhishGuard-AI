@@ -7,3 +7,5 @@ __pycache__/
 .streamlit/secrets.toml
 data/URL_Dataset1.csv
 data/phishguard_ai_emails_500.csv
+URL_Dataset1.csv
+phishguard_ai_emails_500.csv
